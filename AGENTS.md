@@ -23,7 +23,7 @@ The organisation's goals are in https://github.com/trajectonomics/goals, `GOALS.
 
 Save owner attention:
 - Finish work end-to-end (commit, push, PR, independent review, `gh pr merge` when green/told to proceed, follow-up steps) without stopping for small permission questions or `## Not done yet` lists.
-- When unsure, consult subagents on other models (`claude-sonnet-5-5`, `gemini-4-hydrogen`, `gemini-4-argon`, `deepseek-v4.1-flash`) instead of asking the owner.
+- When unsure, consult subagents on other models (`claude-sonnet-5-5`, `gemini-4-hydrogen`, `gemini-4-argon`, `claude-haiku-5-5`) instead of asking the owner.
 - Check live GitHub state (`gh issue view`, `gh pr view`) and CLI/API schemas before claiming a blocker.
 - Keep owner replies short (lead with what only the owner must do).
 - Record durable lessons in repo instructions rather than agent memory.
